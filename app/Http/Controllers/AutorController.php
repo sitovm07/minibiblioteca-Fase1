@@ -23,8 +23,7 @@ class AutorController extends Controller {
 
     public function store(Request $request): RedirectResponse {
         $rules = [
-            'nombre'           => ['required', 'max:100',
-                                   Rule::unique('autor')->where(fn ($q) => $q->where('apellidos', $request->apellidos))],
+            'nombre'           => 'required|max:100|unique:autor,nombre,NULL,id,apellidos,' . $request->apellidos,
             'apellidos'        => 'required|max:150',
             'nacionalidad'     => 'nullable|max:60',
             'fecha_nacimiento' => 'nullable|date|before:today',

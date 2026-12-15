@@ -1,3 +1,22 @@
+Pasos a seguir para recuperar el proyecto en local
+
+1- git clone https://github.com/sitovm07/minibiblioteca-Fase1.git
+2- composer install
+3- cp .env.example .env
+4- php artisan key:generate
+5- php artisan migrate
+6- permisos
+7- rellenar la BD, .env y el --seed
+
+
+
+
+
+
+
+
+
+
 ![Para realizar esta practica deberemos comenzar realizando un composer create-project donde crearemos nuestro proyecto laravel/laravel biblioteca, posteriormente nos loguearemos en mysql con root y crearemos dentro de el env de muestra aplicacion de biblioteca todas las conexiones con la base de datos arreglando el mismo env con todos los nuevos datos:](capturas/recop1.png) 
 
 ![A raiz de todos los cambios que he echo acabo recibiendo muchos problemas sobretodo de permisos y de errores pero finalmente, cambiando el welcome.blade.php que era sobretodo lo que me daba mas problemas, consigo darle el inicio de visibilidad a mi aplicación](capturas/inicio2.png)
